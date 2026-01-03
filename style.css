@@ -305,6 +305,8 @@ header {
   border-radius: 8px;
   font-weight: bold;
   font-size: 1rem;
+  outline: none;
+  border: none;
 }
 .btn1:hover {
   background-color: #e0e7ff;
@@ -397,11 +399,13 @@ footer {
     color: #ffffff;
   }
 
-  .btn.secondary {
+  .btn1 {
     background-color: #374151;
     color: #e5e7eb;
   }
-
+  .btn1:hover {
+    background-color: #4b5563;
+  }
   /* Hero text */
   .hero p {
     color: #9ca3af;
